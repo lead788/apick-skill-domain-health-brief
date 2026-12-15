@@ -1,0 +1,40 @@
+{
+  "sampleKind": "lines",
+  "sampleFile": "sample.txt",
+  "sampleValues": [
+    "example.co.kr"
+  ],
+  "sampleOptions": {},
+  "mock": {
+    "/rest/nslookup": {
+      "result": [
+        "93.184.216.34",
+        "93.184.216.35"
+      ],
+      "cost": 10
+    },
+    "/rest/whois": {
+      "result": "도메인이름 : example.co.kr\n등록인 : 홍길동\n",
+      "cost": 100
+    }
+  },
+  "expect": {
+    "DNS 응답": "93.184.216.34, 93.184.216.35"
+  },
+  "expectedRows": [
+    {
+      "입력값": "example.co.kr",
+      "DNS 응답": "93.184.216.34, 93.184.216.35",
+      "등록 정보 글자 수": 32,
+      "등록 정보": "도메인이름 : example.co.kr 등록인 : 홍길동",
+      "처리상태": "완료"
+    }
+  ],
+  "expectedEndpoints": [
+    "/rest/nslookup",
+    "/rest/whois"
+  ],
+  "expectedFirstParams": {
+    "domain": "example.co.kr"
+  }
+}

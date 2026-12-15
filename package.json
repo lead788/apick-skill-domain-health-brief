@@ -1,0 +1,26 @@
+{
+  "name": "apick-skill-domain-health-brief",
+  "version": "1.0.0",
+  "description": "도메인 상태 브리프 스킬 — 도메인의 DNS 레코드와 등록 정보를 함께 확인해 이전·만료·설정 점검 자료를 만듭니다.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "skill-domain-health-brief": "bin/skill-domain-health-brief.mjs"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node bin/skill-domain-health-brief.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "apick",
+    "korean-api",
+    "claude-skill",
+    "domain",
+    "dns"
+  ],
+  "author": "APICK",
+  "homepage": "https://apick.app"
+}
